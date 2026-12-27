@@ -1,0 +1,5 @@
+python-maturin (100:1.17.0-1) UNRELEASED; urgency=medium
+
+  * https://github.com/PyO3/maturin/releases/tag/v1.17.0
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Tue, 22 Dec 2026 23:22:32 +0800
